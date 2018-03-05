@@ -34,4 +34,5 @@
 * [[Order of operations|Order-operations]]
 * [[Scope|Scope]]
 * [[Errors|Errors]]
+* [[Union-first notation|Union-first]]
 * [[The stack|Stack]]
