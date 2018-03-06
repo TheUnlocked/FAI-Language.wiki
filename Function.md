@@ -1,5 +1,5 @@
 # Define specification
-The function define specification is detailed in the [[definitions page|Definitions]]
+The function define specification is detailed in the [[definitions page|Definitions]].
 
 # Call specification
 ```
