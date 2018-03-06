@@ -3,13 +3,17 @@ Numbers are an [[evaluated type|Type-evaluation]] in FAI which stores a [complex
 
 ## Display
 ### Literal
-The number literal allows for the following types of constructs:  
+The number literal allows for the following types of constructs:
+
 `10`  
 `1.1`  
 `.5`  
 `13.2i`  
 `i`  
-For a more specific explanation, any decimal number or integer may be used, and `i` may be appended to it if it is an imaginary number, or `i` on its own may be used to represent `1i`.
+`1.2e6`  
+`7.8E-5i`
+
+For a more specific explanation, any decimal number or integer may be used, and `i` may be appended to it if it is an imaginary number, or `i` on its own may be used to represent `1i`. For scientific notation, an `e` or `E` character followed by an integer n before the optional `i` character will multiply the value by 10<sup>n</sup>.
 
 You may notice that there is no support for the `a+bi` format in number literals. Due to [[order of operations|Order-operations]] in FAI, an `a+bi` literal is not necessary for that form to parse correctly.
 
