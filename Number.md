@@ -1,4 +1,3 @@
-# Number
 `Number`s are an [[evaluated type|Type-evaluation]] in FAI which stores a [complex number](https://en.wikipedia.org/wiki/Complex_number). `Number`s use [double precision](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) floating-point values for both the real and imaginary parts.
 
 ## Display
