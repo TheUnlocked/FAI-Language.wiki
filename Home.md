@@ -7,19 +7,18 @@
 * [[Boolean|Boolean]]
 * [[String|String]]
 * [[Union|Union]]
-	* [[Void|Void]]
+    * [[Void|Void]]
 * [[Vector|Vector]]
 * [[Tuple|Tuple]]
 
 ### Calls
 * [[Definition|Definitions]]
-	* [[update|update]]
+    * [[update|update]]
     * [[memo|memo]]
-    * [[Variable arguments parameter|Variable-arguments]]
 
 ### Expressions
 * [[Function expression|Function-expression]]
-	* [[Tuple expansion|Tuple-expansion]]
+    * [[Tuple expansion|Tuple-expansion]]
 * [[Binary operators|Binary-operators]]
 * [[Prefix operators|Prefix-operators]]
 * [[Piecewise expression|Piecewise-expression]]
