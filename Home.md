@@ -13,8 +13,6 @@
 
 ### Calls
 * [[Definition|Definitions]]
-    * [[update|update]]
-    * [[memo|memo]]
 
 ### Expressions
 * [[Function expression|Function-expression]]
