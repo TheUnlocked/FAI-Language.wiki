@@ -32,4 +32,4 @@ update memo g
 Because `g(9)` had been cached to evaluate to `5`, it would've incorrectly returned `5` when it should return `5.5` based on the new definition of `f`. `update memo` prevents that.
 
 # Valid names
-The first character of a name may be any letter, uppercase or lowercase, or `_`. The rest of the characters may be those characters as well as any digit. A name cannot be a [[reserved name|Reserved-names]].
+The first character of a name may be any letter, uppercase or lowercase, or `_`. The rest of the characters may be those characters as well as any digit. A defined name cannot be a [[reserved name|Reserved-names]].
