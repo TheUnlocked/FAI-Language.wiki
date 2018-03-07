@@ -20,3 +20,7 @@ The string form of functions is `(a, b, c, ..., z) -> <expression>`, like the li
 
 ## Operators
 Functions only support the equality and inequality operators, though at some point they may support [pipelining](https://github.com/TheUnlocked/FAI-Language/issues/11) and/or composition.
+
+# Other details
+## `self`
+`self` is a [[reserved name|Reserved-names]] defined to be the function currently being called. It may be used in any function expression as a way to pass the current function as an argument or to call the current function recursively. This mainly helps alleviate the need for helper functions in FAI.
