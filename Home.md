@@ -1,6 +1,6 @@
 # FAI Language Wiki
 
-## Specification
+## Draft 1.0 Specification
 ### Types
 * [[Number|Number]]
 * [[Function|Function]]
