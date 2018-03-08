@@ -32,4 +32,5 @@
 * [[Scope|Scope]]
 * [[Errors|Errors]]
 * [[Union-first notation|Union-first]]
+* [[Type evaluation|Type-evaluation]]
 * [[The stack|Stack]]
