@@ -21,7 +21,7 @@ Functions only support the equality and inequality operators, though at some poi
 
 # Other details
 ## Memoized flag
-Each function object contains a memoized flag. Each time the function returns a value, if the memoized flag is on, the function will cache the memoized value. These memoized values may then be cleared with the [[update memo|update#memo]] command.
+Each function object contains a memoized flag. Each time the function returns a value, if the memoized flag is on, the function will cache the memoized value. These memoized values may then be cleared with the [[update memo|Definitions#update-memo]] command.
 
 ## `self`
 `self` is a [[reserved name|Reserved-names]] defined to be the function currently being called. It may be used in any function expression as a way to pass the current function as an argument or to call the current function recursively. This mainly helps alleviate the need for helper functions in FAI.
