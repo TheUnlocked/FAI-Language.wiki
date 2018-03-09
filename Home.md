@@ -1,4 +1,5 @@
 # FAI Language Wiki
+[[Wiki contributing guidelines|Wiki-contributing-guidelines]]
 
 ## Draft 1.0 Specification
 ### Types
