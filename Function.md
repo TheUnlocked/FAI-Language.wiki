@@ -2,7 +2,7 @@
 The function define specification is detailed in the [[definitions page|Definitions]].
 
 # Call specification
-All functions are called with the syntax `<function>(a, b, c, ..., z)` where `<function>` represents any function object and `a, b, c, ..., z` represents an argument list. Each argument is placed into its respective parameter slot in the function. If too many or not enough arguments are provided, an error is thrown.
+All functions are called with the syntax `<function>(a, b, c, ..., z)` where `<function>` represents any function object and `a, b, c, ..., z` represents an argument list. Each argument is placed into its respective parameter slot in the function. Then the expression within the function is evaluated, or the external implementation is called, and in both cases the result is returned. If too many or not enough arguments are provided, an error is thrown.
 
 ## Tuple Unpacking
 Any tuple argument may be followed with ellipses (`...` or `..`) to unpack its values into arguments. For example:
