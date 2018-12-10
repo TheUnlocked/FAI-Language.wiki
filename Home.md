@@ -22,7 +22,6 @@
 
 ### Non-Literal Expressions
 * [[Invoke expression|Function#call-specification]]
-    * [[Tuple unpacking|Tuple-unpacking]]
 * [[Relational operators|Relational-operators]]
 * [[Binary operators|Binary-operators]]
 * [[Prefix operators|Prefix-operators]]
