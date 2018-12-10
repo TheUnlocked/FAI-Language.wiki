@@ -22,7 +22,7 @@
 
 ### Non-Literal Expressions
 * [[Invoke expression|Invoke-expression]]
-    * [[Tuple expansion|Tuple-expansion]]
+    * [[Tuple unpacking|Tuple-unpacking]]
 * [[Relational operators|Relational-operators]]
 * [[Binary operators|Binary-operators]]
 * [[Prefix operators|Prefix-operators]]
