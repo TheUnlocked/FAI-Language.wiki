@@ -4,7 +4,7 @@
 ## Draft 1.0 Specification
 ### Types
 * [[Number|Number]]
-* [[Function|Function]]
+* [[Function|Function#type-specification]]
 * [[Boolean|Boolean]]
 * [[String|String]]
 * [[Union|Union]]*
@@ -21,7 +21,7 @@
 * [[Definition|Definitions]]
 
 ### Non-Literal Expressions
-* [[Invoke expression|Invoke-expression]]
+* [[Invoke expression|Function#call-specification]]
     * [[Tuple unpacking|Tuple-unpacking]]
 * [[Relational operators|Relational-operators]]
 * [[Binary operators|Binary-operators]]
