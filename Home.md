@@ -34,7 +34,7 @@
     * [[Number built-ins|Number-builtins]]
     * [[Collection built-ins|Collection-builtins]]
     * [[Type built-ins|Type-builtins]]
-* [[Importers|Importers]]
+* [[Importers|Import#importers]]
 
 ### Other Details
 * [[Order of operations|Order-operations]]
