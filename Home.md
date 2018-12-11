@@ -14,7 +14,7 @@
 
 \* Ignoring implementation details, a union is not a type per say, but rather multiple values bound into a common name.
 
-\** The meaning of `undefined` has not been fully decided on, but one contending meaning is a lack of any values, in which case it, similar to unions, would not exactly be a "type."
+\** The precise meaning of `undefined` is still in flux, but the primary idea is that undefined represents a lack of any values so, similar to unions, `undefined` would not exactly be a "type."
 
 ### Statements
 * [[Import|Import]]
