@@ -1,4 +1,4 @@
-This article assumes you already know how to [[use fai|Use-fai]].
+This article assumes you already know how to [[use the fai interpreter|Use-fai]].
 
 If you're already a veteran programmer, here's what you need to know:
 
