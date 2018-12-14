@@ -2,7 +2,7 @@
 [[Wiki contributing guidelines|Wiki-contributing-guidelines]]
 
 ## Get Started
-* [[Running .NET FAI|Use-fai]]
+* [[Running FAI|Use-fai]]
 * [[Quick start|Quick-start]]
 
 ## Draft 1.0 Specification
