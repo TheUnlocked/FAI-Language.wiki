@@ -42,7 +42,6 @@
 
 ### Other Details
 * [[Order of operations|Order-operations]]
-* [[Scope|Scope]]
 * [[Errors|Errors]]
 * [[Union display notation|Union-notation]]
 * [[Type evaluation|Type-evaluation]]
