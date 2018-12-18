@@ -2,12 +2,12 @@ The relational operators are `=`, `~=`, `>`, `<`, `>=`, and `<=`. Unlike binary 
 
 ```
    +
- /  \
-1    +
-   /   \
-  2     +
-      /   \
-     3     4
+ /   \
+1     +
+    /   \
+   2     +
+       /   \
+      3     4
 ```
 Whereas the code `1 < 2 < 3 < 4` is broken down into the expression tree:
 ```
